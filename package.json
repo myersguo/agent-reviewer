@@ -1,0 +1,14 @@
+{
+  "name": "agent-reviewer",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace apps/api run dev",
+    "dev:web": "npm --workspace apps/web run dev",
+    "build:web": "npm --workspace apps/web run build",
+    "install:claude-hooks": "node scripts/install-claude-hooks.js"
+  }
+}
